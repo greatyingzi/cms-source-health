@@ -1,0 +1,45 @@
+# 浮光影院 源健康体检(执行体在 GHA, 判定仍在私有站的 Worker)
+#
+# 背景: 私有视频站的源池体检原来跑在 Cloudflare Workers cron(15 */3), 但免费版单次调用只有
+#   50 次子请求 → 一轮只够探 6~7 个源, 全池 21 个要 ~9 小时才轮一圈。本公开仓库的 Actions 分钟无限,
+#   一次能把全池探完; 判定阈值不在本仓库(见 README「判定不搬」)。
+#
+# 需要的仓库 secret:
+#   VIDEOAPP_ADMIN_KEY  私有站 ADMIN_KEY(只用于调 /admin/*, 不会打印)
+#   (可选) VIDEOAPP_BASE 默认 https://app.depthsnap.com
+#
+# 安全: 只在默认分支的 schedule/workflow_dispatch 下运行; fork 的 PR 拿不到 secret 也不会跑 schedule。
+name: pool-health
+on:
+  schedule:
+    - cron: "5 */3 * * *"     # 错开 Worker 的 :15, 避免同一分钟打两轮
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pool-health
+  cancel-in-progress: false
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Probe all active sources and push raw evidence
+        env:
+          VIDEOAPP_BASE: ${{ vars.VIDEOAPP_BASE || 'https://app.depthsnap.com' }}
+          VIDEOAPP_ADMIN_KEY: ${{ secrets.VIDEOAPP_ADMIN_KEY }}
+        run: |
+          if [ -z "$VIDEOAPP_ADMIN_KEY" ]; then
+            echo "::error title=缺少 secret::仓库未配置 VIDEOAPP_ADMIN_KEY"
+            exit 1
+          fi
+          python3 scripts/pool_health.py --samples 5
