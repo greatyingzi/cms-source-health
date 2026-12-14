@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": 1797233798,
+  "generated_at": 1797272663,
   "checker": "github-actions/overseas",
   "note": "overseas 视角: 用于筛选; 最终可用性请在使用方网络内复测",
   "sources": [
@@ -10,22 +10,17 @@
       "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
       "first_seen": 1791387214,
       "last_ok": 1794321596,
-      "last_fail": 1797233681,
+      "last_fail": 1797272413,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1240,
-        "checked_at": 1797233681
+        "ms": 2608,
+        "checked_at": 1797272413
       },
       "history": [
-        {
-          "at": 1795850103,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864556,
           "rate": 0.0,
@@ -220,6 +215,11 @@
           "at": 1797233681,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272413,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -229,22 +229,17 @@
       "api": "https://api.zuidapi.com/api.php/provide/vod",
       "first_seen": 1791387215,
       "last_ok": 1794321597,
-      "last_fail": 1797233681,
+      "last_fail": 1797272414,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1149,
-        "checked_at": 1797233681
+        "ms": 3068,
+        "checked_at": 1797272414
       },
       "history": [
-        {
-          "at": 1795850103,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864556,
           "rate": 0.0,
@@ -439,6 +434,11 @@
           "at": 1797233681,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272414,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -447,23 +447,18 @@
       "name": "如意",
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "first_seen": 1791387215,
-      "last_ok": 1797180995,
-      "last_fail": 1797233686,
+      "last_ok": 1797272425,
+      "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 0,
-        "rate": 0.0,
-        "reason": "all sampled streams dead",
-        "ms": 5639,
-        "checked_at": 1797233686
+        "sampled": 8,
+        "playable": 2,
+        "rate": 0.25,
+        "reason": "",
+        "ms": 14766,
+        "checked_at": 1797272425
       },
       "history": [
-        {
-          "at": 1795850106,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864569,
           "rate": 0.625,
@@ -658,6 +653,11 @@
           "at": 1797233686,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272425,
+          "rate": 0.25,
+          "api_ok": true
         }
       ]
     },
@@ -666,23 +666,18 @@
       "name": "魔都",
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
       "first_seen": 1791387215,
-      "last_ok": 1797233686,
+      "last_ok": 1797272425,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 8,
+        "rate": 1.0,
         "reason": "",
-        "ms": 3209,
-        "checked_at": 1797233686
+        "ms": 10678,
+        "checked_at": 1797272425
       },
       "history": [
-        {
-          "at": 1795850106,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864569,
           "rate": 1.0,
@@ -877,6 +872,11 @@
           "at": 1797233686,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272425,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -886,22 +886,17 @@
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "first_seen": 1791387215,
       "last_ok": 1795693649,
-      "last_fail": 1797233686,
+      "last_fail": 1797272425,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2574,
-        "checked_at": 1797233686
+        "ms": 7223,
+        "checked_at": 1797272425
       },
       "history": [
-        {
-          "at": 1795850106,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864569,
           "rate": 0.0,
@@ -1096,6 +1091,11 @@
           "at": 1797233686,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272425,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -1105,22 +1105,17 @@
       "api": "https://cj.lziapi.com/api.php/provide/vod",
       "first_seen": 1791387215,
       "last_ok": null,
-      "last_fail": 1797233686,
+      "last_fail": 1797272425,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2905,
-        "checked_at": 1797233686
+        "ms": 8678,
+        "checked_at": 1797272425
       },
       "history": [
-        {
-          "at": 1795850106,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864579,
           "rate": 0.0,
@@ -1315,6 +1310,11 @@
           "at": 1797233686,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272425,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -1324,22 +1324,17 @@
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "first_seen": 1791387215,
       "last_ok": null,
-      "last_fail": 1797233686,
+      "last_fail": 1797272428,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5078,
-        "checked_at": 1797233686
+        "ms": 14473,
+        "checked_at": 1797272428
       },
       "history": [
-        {
-          "at": 1795850107,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864579,
           "rate": 0.0,
@@ -1534,6 +1529,11 @@
           "at": 1797233686,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272428,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -1543,22 +1543,17 @@
       "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
       "first_seen": 1791387215,
       "last_ok": null,
-      "last_fail": 1797233687,
+      "last_fail": 1797272428,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5931,
-        "checked_at": 1797233687
+        "ms": 13933,
+        "checked_at": 1797272428
       },
       "history": [
-        {
-          "at": 1795850109,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864579,
           "rate": 0.0,
@@ -1751,6 +1746,11 @@
         },
         {
           "at": 1797233687,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272428,
           "rate": 0.0,
           "api_ok": true
         }
@@ -1762,22 +1762,17 @@
       "api": "https://api.wwzy.tv/api.php/provide/vod",
       "first_seen": 1791387215,
       "last_ok": null,
-      "last_fail": 1797233687,
+      "last_fail": 1797272428,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 574,
-        "checked_at": 1797233687
+        "ms": 829,
+        "checked_at": 1797272428
       },
       "history": [
-        {
-          "at": 1795850109,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864579,
           "rate": 0.0,
@@ -1970,6 +1965,11 @@
         },
         {
           "at": 1797233687,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272428,
           "rate": 0.0,
           "api_ok": false
         }
@@ -1981,22 +1981,17 @@
       "api": "https://api.1080zyku.com/inc/api.php/provide/vod",
       "first_seen": 1791387215,
       "last_ok": null,
-      "last_fail": 1797233687,
+      "last_fail": 1797272428,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 242,
-        "checked_at": 1797233687
+        "ms": 669,
+        "checked_at": 1797272428
       },
       "history": [
-        {
-          "at": 1795850109,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864579,
           "rate": 0.0,
@@ -2191,6 +2186,11 @@
           "at": 1797233687,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272428,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -2200,22 +2200,17 @@
       "api": "https://collect.wolongzyw.com/api.php/provide/vod",
       "first_seen": 1791387215,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272428,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 4428,
-        "checked_at": 1797233688
+        "ms": 624,
+        "checked_at": 1797272428
       },
       "history": [
-        {
-          "at": 1795850109,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864579,
           "rate": 0.0,
@@ -2410,6 +2405,11 @@
           "at": 1797233688,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272428,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -2419,22 +2419,17 @@
       "api": "https://api.apibdzy.com/api.php/provide/vod",
       "first_seen": 1791414134,
       "last_ok": 1795693649,
-      "last_fail": 1797233688,
+      "last_fail": 1797272429,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3439,
-        "checked_at": 1797233688
+        "ms": 9728,
+        "checked_at": 1797272429
       },
       "history": [
-        {
-          "at": 1795850109,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864579,
           "rate": 0.0,
@@ -2629,6 +2624,11 @@
           "at": 1797233688,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272429,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -2638,22 +2638,17 @@
       "api": "https://api.ukuapi.com/api.php/provide/vod",
       "first_seen": 1791414134,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3859,
-        "checked_at": 1797233688
+        "ms": 10455,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -2846,6 +2841,11 @@
         },
         {
           "at": 1797233688,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272430,
           "rate": 0.0,
           "api_ok": true
         }
@@ -2857,22 +2857,17 @@
       "api": "https://www.qilinzyz.com/api.php/provide/vod",
       "first_seen": 1791414134,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 139,
-        "checked_at": 1797233688
+        "ms": 344,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -3067,6 +3062,11 @@
           "at": 1797233688,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272430,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -3076,22 +3076,17 @@
       "api": "http://api.fqzy.cc/api.php/provide/vod",
       "first_seen": 1791414135,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 507,
-        "checked_at": 1797233688
+        "ms": 553,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -3284,6 +3279,11 @@
         },
         {
           "at": 1797233688,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272430,
           "rate": 0.0,
           "api_ok": false
         }
@@ -3295,22 +3295,17 @@
       "api": "https://www.hongniuzy1.com/inc/api.php",
       "first_seen": 1791414135,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 103,
-        "checked_at": 1797233688
+        "ms": 173,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -3505,6 +3500,11 @@
           "at": 1797233688,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272430,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -3514,22 +3514,17 @@
       "api": "https://api.wujinapi.com/api.php/provide/vod",
       "first_seen": 1791414135,
       "last_ok": 1794321609,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1439,
-        "checked_at": 1797233688
+        "ms": 2806,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -3724,6 +3719,11 @@
           "at": 1797233688,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272430,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -3733,22 +3733,17 @@
       "api": "http://www.kuaibozy.com/api.php/provide/vod",
       "first_seen": 1791414135,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 403",
-        "ms": 292,
-        "checked_at": 1797233688
+        "ms": 215,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -3941,6 +3936,11 @@
         },
         {
           "at": 1797233688,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272430,
           "rate": 0.0,
           "api_ok": false
         }
@@ -3952,22 +3952,17 @@
       "api": "http://zy.yilans.net:8090/api.php/provide/vod",
       "first_seen": 1791414135,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 60,
-        "checked_at": 1797233688
+        "ms": 42,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -4160,6 +4155,11 @@
         },
         {
           "at": 1797233688,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272430,
           "rate": 0.0,
           "api_ok": false
         }
@@ -4171,22 +4171,17 @@
       "api": "http://vipmv.cc/api.php/provide/vod",
       "first_seen": 1791414136,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 403",
-        "ms": 83,
-        "checked_at": 1797233688
+        "ms": 122,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -4379,6 +4374,11 @@
         },
         {
           "at": 1797233688,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272430,
           "rate": 0.0,
           "api_ok": false
         }
@@ -4390,22 +4390,17 @@
       "api": "https://demo.if101.tv/api.php/provide/vod",
       "first_seen": 1791414136,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 14,
-        "checked_at": 1797233688
+        "ms": 40,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -4598,6 +4593,11 @@
         },
         {
           "at": 1797233688,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272430,
           "rate": 0.0,
           "api_ok": false
         }
@@ -4609,22 +4609,17 @@
       "api": "https://zy.renrenmi.cc/api.php/provide/vod",
       "first_seen": 1791414136,
       "last_ok": null,
-      "last_fail": 1797233688,
+      "last_fail": 1797272430,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 225,
-        "checked_at": 1797233688
+        "ms": 129,
+        "checked_at": 1797272430
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -4819,6 +4814,11 @@
           "at": 1797233688,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272430,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -4828,22 +4828,17 @@
       "api": "http://cj.ffzyapi.com/api.php/provide/vod",
       "first_seen": 1791414139,
       "last_ok": null,
-      "last_fail": 1797233692,
+      "last_fail": 1797272438,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 4889,
-        "checked_at": 1797233692
+        "ms": 12571,
+        "checked_at": 1797272438
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -5036,6 +5031,11 @@
         },
         {
           "at": 1797233692,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272438,
           "rate": 0.0,
           "api_ok": true
         }
@@ -5047,22 +5047,17 @@
       "api": "https://haiwaikan.com/api.php/provide/vod",
       "first_seen": 1791414139,
       "last_ok": null,
-      "last_fail": 1797233692,
+      "last_fail": 1797272438,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 264,
-        "checked_at": 1797233692
+        "ms": 133,
+        "checked_at": 1797272438
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -5255,6 +5250,11 @@
         },
         {
           "at": 1797233692,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272438,
           "rate": 0.0,
           "api_ok": false
         }
@@ -5266,22 +5266,17 @@
       "api": "https://api.kuaifan.tv/api.php/provide/vod",
       "first_seen": 1791414139,
       "last_ok": null,
-      "last_fail": 1797233692,
+      "last_fail": 1797272438,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 19,
-        "checked_at": 1797233692
+        "ms": 30,
+        "checked_at": 1797272438
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -5476,6 +5471,11 @@
           "at": 1797233692,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272438,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -5484,23 +5484,18 @@
       "name": "api-maoyanapi-top",
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "first_seen": 1793200190,
-      "last_ok": 1797233692,
+      "last_ok": 1797272438,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 8,
+        "rate": 1.0,
         "reason": "",
-        "ms": 3876,
-        "checked_at": 1797233692
+        "ms": 9270,
+        "checked_at": 1797272438
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864611,
           "rate": 0.125,
@@ -5695,6 +5690,11 @@
           "at": 1797233692,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272438,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -5703,23 +5703,18 @@
       "name": "api-xiaojizy-live",
       "api": "https://api.xiaojizy.live/provide/vod",
       "first_seen": 1793200191,
-      "last_ok": 1797233692,
+      "last_ok": 1797272438,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 1190,
-        "checked_at": 1797233692
+        "ms": 7175,
+        "checked_at": 1797272438
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864611,
           "rate": 1.0,
@@ -5912,6 +5907,11 @@
         },
         {
           "at": 1797233692,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272438,
           "rate": 1.0,
           "api_ok": true
         }
@@ -5923,22 +5923,17 @@
       "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
       "first_seen": 1793200201,
       "last_ok": null,
-      "last_fail": 1797233692,
+      "last_fail": 1797272438,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 465,
-        "checked_at": 1797233692
+        "ms": 1574,
+        "checked_at": 1797272438
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -6133,6 +6128,11 @@
           "at": 1797233692,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272438,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -6141,23 +6141,18 @@
       "name": "caiji-maotaizy-cc",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "first_seen": 1793200232,
-      "last_ok": 1797181002,
-      "last_fail": 1797233692,
+      "last_ok": 1797272442,
+      "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 0,
-        "rate": 0.0,
-        "reason": "all sampled streams dead",
-        "ms": 4250,
-        "checked_at": 1797233692
+        "sampled": 8,
+        "playable": 3,
+        "rate": 0.375,
+        "reason": "",
+        "ms": 12854,
+        "checked_at": 1797272442
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864611,
           "rate": 0.0,
@@ -6352,6 +6347,11 @@
           "at": 1797233692,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272442,
+          "rate": 0.375,
+          "api_ok": true
         }
       ]
     },
@@ -6360,23 +6360,18 @@
       "name": "ckzy-me",
       "api": "https://ckzy.me/api.php/provide/vod",
       "first_seen": 1793200232,
-      "last_ok": 1797233692,
+      "last_ok": 1797272442,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 1565,
-        "checked_at": 1797233692
+        "ms": 8199,
+        "checked_at": 1797272442
       },
       "history": [
-        {
-          "at": 1795850129,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864611,
           "rate": 1.0,
@@ -6571,6 +6566,11 @@
           "at": 1797233692,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272442,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -6579,23 +6579,18 @@
       "name": "fqzy-me",
       "api": "https://fqzy.me//api.php/provide/vod",
       "first_seen": 1793200232,
-      "last_ok": 1797233692,
+      "last_ok": 1797272442,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2660,
-        "checked_at": 1797233692
+        "ms": 8113,
+        "checked_at": 1797272442
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -6790,6 +6785,11 @@
           "at": 1797233692,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272442,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -6798,23 +6798,18 @@
       "name": "iqiyizyapi-com",
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "first_seen": 1793200232,
-      "last_ok": 1797233700,
+      "last_ok": 1797272460,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 11899,
-        "checked_at": 1797233700
+        "ms": 24815,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -7009,6 +7004,11 @@
           "at": 1797233700,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272460,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -7017,23 +7017,18 @@
       "name": "jkunzyapi-com",
       "api": "https://jkunzyapi.com/api.php/provide/vod",
       "first_seen": 1793200232,
-      "last_ok": 1797233700,
+      "last_ok": 1797272460,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2058,
-        "checked_at": 1797233700
+        "ms": 6558,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -7226,6 +7221,11 @@
         },
         {
           "at": 1797233700,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272460,
           "rate": 1.0,
           "api_ok": true
         }
@@ -7237,22 +7237,17 @@
       "api": "https://hsckzy888.com/api.php/provide/vod",
       "first_seen": 1793200232,
       "last_ok": null,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 609,
-        "checked_at": 1797233700
+        "ms": 2915,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -7445,6 +7440,11 @@
         },
         {
           "at": 1797233700,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272460,
           "rate": 0.0,
           "api_ok": true
         }
@@ -7456,22 +7456,17 @@
       "api": "https://jyzyapi.com/provide/vod",
       "first_seen": 1793200232,
       "last_ok": 1796738228,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5023,
-        "checked_at": 1797233700
+        "ms": 6821,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -7664,6 +7659,11 @@
         },
         {
           "at": 1797233700,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272460,
           "rate": 0.0,
           "api_ok": true
         }
@@ -7675,22 +7675,17 @@
       "api": "https://jszyapi.com/api.php/provide/vod",
       "first_seen": 1793200232,
       "last_ok": null,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 693,
-        "checked_at": 1797233700
+        "ms": 1708,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -7885,6 +7880,11 @@
           "at": 1797233700,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272460,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -7893,23 +7893,18 @@
       "name": "naixxzy-com",
       "api": "https://naixxzy.com/api.php/provide/vod",
       "first_seen": 1793200232,
-      "last_ok": 1797233700,
+      "last_ok": 1797272460,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2668,
-        "checked_at": 1797233700
+        "ms": 8970,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -8102,6 +8097,11 @@
         },
         {
           "at": 1797233700,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272460,
           "rate": 1.0,
           "api_ok": true
         }
@@ -8113,22 +8113,17 @@
       "api": "https://subocaiji.com/api.php/provide/vod",
       "first_seen": 1793200232,
       "last_ok": 1794750370,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 707,
-        "checked_at": 1797233700
+        "ms": 2073,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -8321,6 +8316,11 @@
         },
         {
           "at": 1797233700,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272460,
           "rate": 0.0,
           "api_ok": true
         }
@@ -8332,22 +8332,17 @@
       "api": "https://subocj.com/api.php/provide/vod",
       "first_seen": 1793200232,
       "last_ok": 1794750370,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1133,
-        "checked_at": 1797233700
+        "ms": 2044,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -8542,6 +8537,11 @@
           "at": 1797233700,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272460,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -8550,23 +8550,18 @@
       "name": "www-heiliaozyapi-com",
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
       "first_seen": 1793200232,
-      "last_ok": 1797233700,
+      "last_ok": 1797272460,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 3333,
-        "checked_at": 1797233700
+        "ms": 10585,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -8759,6 +8754,11 @@
         },
         {
           "at": 1797233700,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272460,
           "rate": 1.0,
           "api_ok": true
         }
@@ -8770,22 +8770,17 @@
       "api": "https://www.hongniuzy3.com/api.php/provide/vod",
       "first_seen": 1793200232,
       "last_ok": null,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 6403,
-        "checked_at": 1797233700
+        "ms": 7787,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -8980,6 +8975,11 @@
           "at": 1797233700,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272460,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -8989,22 +8989,17 @@
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "first_seen": 1793200232,
       "last_ok": null,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5304,
-        "checked_at": 1797233700
+        "ms": 7257,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -9199,6 +9194,11 @@
           "at": 1797233700,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272460,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -9207,23 +9207,18 @@
       "name": "www-jingpinx-com",
       "api": "https://www.jingpinx.com/api.php/provide/vod",
       "first_seen": 1793200232,
-      "last_ok": 1797233700,
+      "last_ok": 1797272460,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2650,
-        "checked_at": 1797233700
+        "ms": 7505,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -9418,6 +9413,11 @@
           "at": 1797233700,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272460,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -9427,22 +9427,17 @@
       "api": "https://www.haohuazy.com/api.php/provide/vod",
       "first_seen": 1793200241,
       "last_ok": null,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1056,
-        "checked_at": 1797233700
+        "ms": 2315,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -9635,6 +9630,11 @@
         },
         {
           "at": 1797233700,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272460,
           "rate": 0.0,
           "api_ok": true
         }
@@ -9646,22 +9646,17 @@
       "api": "https://www.huyaapi.com/api.php/provide/vod",
       "first_seen": 1793200243,
       "last_ok": 1794825071,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 395,
-        "checked_at": 1797233700
+        "ms": 1805,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -9856,6 +9851,11 @@
           "at": 1797233700,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272460,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -9864,23 +9864,18 @@
       "name": "yutuzy10-com",
       "api": "https://yutuzy10.com/api.php/provide/vod",
       "first_seen": 1793200243,
-      "last_ok": 1797233700,
+      "last_ok": 1797272460,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 5,
+        "rate": 0.625,
         "reason": "",
-        "ms": 1620,
-        "checked_at": 1797233700
+        "ms": 6602,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.75,
@@ -10075,6 +10070,11 @@
           "at": 1797233700,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272460,
+          "rate": 0.625,
+          "api_ok": true
         }
       ]
     },
@@ -10084,22 +10084,17 @@
       "api": "https://bf.xoxowin86cisyap.com/api.php/provide/vod",
       "first_seen": 1793200243,
       "last_ok": 1795693695,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3151,
-        "checked_at": 1797233700
+        "ms": 6885,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -10292,6 +10287,11 @@
         },
         {
           "at": 1797233700,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272460,
           "rate": 0.0,
           "api_ok": true
         }
@@ -10303,22 +10303,17 @@
       "api": "http://by.bfzyapi.com/api.php/provide/vod",
       "first_seen": 1793200271,
       "last_ok": 1795693695,
-      "last_fail": 1797233700,
+      "last_fail": 1797272460,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2182,
-        "checked_at": 1797233700
+        "ms": 6334,
+        "checked_at": 1797272460
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -10513,6 +10508,11 @@
           "at": 1797233700,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272460,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -10522,22 +10522,17 @@
       "api": "https://hong.hgyx.vip/api.php/provide/vod",
       "first_seen": 1793200271,
       "last_ok": 1797181076,
-      "last_fail": 1797233702,
+      "last_fail": 1797272468,
       "overseas": {
-        "api_ok": true,
-        "sampled": 3,
+        "api_ok": false,
+        "sampled": 0,
         "playable": 0,
         "rate": 0.0,
-        "reason": "all sampled streams dead",
-        "ms": 4571,
-        "checked_at": 1797233702
+        "reason": "api http 504",
+        "ms": 15652,
+        "checked_at": 1797272468
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.333,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.25,
@@ -10732,6 +10727,11 @@
           "at": 1797233702,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272468,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -10741,22 +10741,17 @@
       "api": "https://caiji.dbzy5.com/api.php/provide/vod",
       "first_seen": 1793200292,
       "last_ok": 1793265291,
-      "last_fail": 1797233702,
+      "last_fail": 1797272468,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 147,
-        "checked_at": 1797233702
+        "ms": 208,
+        "checked_at": 1797272468
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -10951,6 +10946,11 @@
           "at": 1797233702,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272468,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -10959,23 +10959,18 @@
       "name": "自动发现·155api.com",
       "api": "https://155api.com/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797233707,
+      "last_ok": 1797272472,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 9272,
-        "checked_at": 1797233707
+        "ms": 19601,
+        "checked_at": 1797272472
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -11170,6 +11165,11 @@
           "at": 1797233707,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272472,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -11178,23 +11178,18 @@
       "name": "自动发现·api.ddapi.cc",
       "api": "https://api.ddapi.cc/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797233707,
+      "last_ok": 1797272472,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
-        "rate": 1.0,
+        "sampled": 8,
+        "playable": 4,
+        "rate": 0.5,
         "reason": "",
-        "ms": 2448,
-        "checked_at": 1797233707
+        "ms": 10125,
+        "checked_at": 1797272472
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.375,
@@ -11389,6 +11384,11 @@
           "at": 1797233707,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272472,
+          "rate": 0.5,
+          "api_ok": true
         }
       ]
     },
@@ -11397,23 +11397,18 @@
       "name": "自动发现·slapibf.com",
       "api": "https://slapibf.com/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797233707,
+      "last_ok": 1797272474,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 6396,
-        "checked_at": 1797233707
+        "ms": 15167,
+        "checked_at": 1797272474
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -11608,6 +11603,11 @@
           "at": 1797233707,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272474,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -11616,23 +11616,18 @@
       "name": "自动发现·apiyutu.com",
       "api": "https://apiyutu.com/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797233707,
+      "last_ok": 1797272474,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 5,
+        "rate": 0.625,
         "reason": "",
-        "ms": 1177,
-        "checked_at": 1797233707
+        "ms": 6337,
+        "checked_at": 1797272474
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.75,
@@ -11827,6 +11822,11 @@
           "at": 1797233707,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272474,
+          "rate": 0.625,
+          "api_ok": true
         }
       ]
     },
@@ -11835,23 +11835,18 @@
       "name": "自动发现·aosikazy.com",
       "api": "https://aosikazy.com/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797233707,
+      "last_ok": 1797272474,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 3456,
-        "checked_at": 1797233707
+        "ms": 9434,
+        "checked_at": 1797272474
       },
       "history": [
-        {
-          "at": 1795850131,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -12046,6 +12041,11 @@
           "at": 1797233707,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272474,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -12054,23 +12054,18 @@
       "name": "自动发现·lbapi9.com",
       "api": "https://lbapi9.com/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797233711,
+      "last_ok": 1797272486,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 10033,
-        "checked_at": 1797233711
+        "ms": 21680,
+        "checked_at": 1797272486
       },
       "history": [
-        {
-          "at": 1795850134,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -12265,6 +12260,11 @@
           "at": 1797233711,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272486,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -12273,23 +12273,18 @@
       "name": "自动发现·shayuapi.com",
       "api": "https://shayuapi.com/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797233712,
+      "last_ok": 1797272490,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 10639,
-        "checked_at": 1797233712
+        "ms": 21999,
+        "checked_at": 1797272490
       },
       "history": [
-        {
-          "at": 1795850138,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -12484,6 +12479,11 @@
           "at": 1797233712,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272490,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -12492,23 +12492,18 @@
       "name": "自动发现·m3u8.apiyhzy.com",
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797233712,
+      "last_ok": 1797272490,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2807,
-        "checked_at": 1797233712
+        "ms": 12772,
+        "checked_at": 1797272490
       },
       "history": [
-        {
-          "at": 1795850138,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -12701,6 +12696,11 @@
         },
         {
           "at": 1797233712,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272490,
           "rate": 1.0,
           "api_ok": true
         }
@@ -12712,22 +12712,17 @@
       "api": "http://sdzyapi.com/api.php/provide/vod",
       "first_seen": 1793203721,
       "last_ok": 1794321652,
-      "last_fail": 1797233712,
+      "last_fail": 1797272490,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 751,
-        "checked_at": 1797233712
+        "ms": 2075,
+        "checked_at": 1797272490
       },
       "history": [
-        {
-          "at": 1795850138,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -12920,6 +12915,11 @@
         },
         {
           "at": 1797233712,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272490,
           "rate": 0.0,
           "api_ok": true
         }
@@ -12931,22 +12931,17 @@
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "first_seen": 1793203721,
       "last_ok": 1794495420,
-      "last_fail": 1797233712,
+      "last_fail": 1797272490,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 361,
-        "checked_at": 1797233712
+        "ms": 1644,
+        "checked_at": 1797272490
       },
       "history": [
-        {
-          "at": 1795850138,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -13139,6 +13134,11 @@
         },
         {
           "at": 1797233712,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272490,
           "rate": 0.0,
           "api_ok": true
         }
@@ -13150,22 +13150,17 @@
       "api": "https://p2100.net/api.php/provide/vod",
       "first_seen": 1793203721,
       "last_ok": null,
-      "last_fail": 1797233712,
+      "last_fail": 1797272490,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 403",
-        "ms": 123,
-        "checked_at": 1797233712
+        "ms": 106,
+        "checked_at": 1797272490
       },
       "history": [
-        {
-          "at": 1795850138,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -13360,6 +13355,11 @@
           "at": 1797233712,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272490,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -13368,23 +13368,18 @@
       "name": "自动发现·lovedan.net",
       "api": "https://lovedan.net/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797181076,
-      "last_fail": 1797233712,
+      "last_ok": 1797272490,
+      "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 0,
-        "rate": 0.0,
-        "reason": "all sampled streams dead",
-        "ms": 3951,
-        "checked_at": 1797233712
+        "sampled": 8,
+        "playable": 1,
+        "rate": 0.125,
+        "reason": "",
+        "ms": 14137,
+        "checked_at": 1797272490
       },
       "history": [
-        {
-          "at": 1795850138,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -13578,6 +13573,11 @@
         {
           "at": 1797233712,
           "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272490,
+          "rate": 0.125,
           "api_ok": true
         }
       ]
@@ -13588,22 +13588,17 @@
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
       "first_seen": 1793203721,
       "last_ok": 1794321653,
-      "last_fail": 1797233712,
+      "last_fail": 1797272490,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1288,
-        "checked_at": 1797233712
+        "ms": 2922,
+        "checked_at": 1797272490
       },
       "history": [
-        {
-          "at": 1795850138,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -13796,6 +13791,11 @@
         },
         {
           "at": 1797233712,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272490,
           "rate": 0.0,
           "api_ok": true
         }
@@ -13807,22 +13807,17 @@
       "api": "http://jinyingzy.com/provide/vod",
       "first_seen": 1793203721,
       "last_ok": 1796646970,
-      "last_fail": 1797233712,
+      "last_fail": 1797272490,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2110,
-        "checked_at": 1797233712
+        "ms": 6640,
+        "checked_at": 1797272490
       },
       "history": [
-        {
-          "at": 1795850138,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -14017,6 +14012,11 @@
           "at": 1797233712,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272490,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -14025,23 +14025,18 @@
       "name": "自动发现·www.madouse.la",
       "api": "http://www.madouse.la/api.php/provide/vod",
       "first_seen": 1793203721,
-      "last_ok": 1797233712,
+      "last_ok": 1797272490,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 6,
+        "playable": 6,
         "rate": 1.0,
         "reason": "",
-        "ms": 1775,
-        "checked_at": 1797233712
+        "ms": 3441,
+        "checked_at": 1797272490
       },
       "history": [
-        {
-          "at": 1795850138,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -14236,6 +14231,11 @@
           "at": 1797233712,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272490,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -14244,23 +14244,18 @@
       "name": "自动发现·apilj.com",
       "api": "https://apilj.com/api.php/provide/vod",
       "first_seen": 1793203724,
-      "last_ok": 1797233714,
+      "last_ok": 1797272493,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
-        "rate": 1.0,
+        "sampled": 8,
+        "playable": 7,
+        "rate": 0.875,
         "reason": "",
-        "ms": 7239,
-        "checked_at": 1797233714
+        "ms": 14387,
+        "checked_at": 1797272493
       },
       "history": [
-        {
-          "at": 1795850140,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -14455,6 +14450,11 @@
           "at": 1797233714,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272493,
+          "rate": 0.875,
+          "api_ok": true
         }
       ]
     },
@@ -14463,23 +14463,18 @@
       "name": "自动发现·fhapi9.com",
       "api": "http://fhapi9.com/api.php/provide/vod",
       "first_seen": 1793203725,
-      "last_ok": 1797233714,
+      "last_ok": 1797272494,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
-        "rate": 1.0,
+        "sampled": 8,
+        "playable": 7,
+        "rate": 0.875,
         "reason": "",
-        "ms": 6942,
-        "checked_at": 1797233714
+        "ms": 14221,
+        "checked_at": 1797272494
       },
       "history": [
-        {
-          "at": 1795850141,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -14674,6 +14669,11 @@
           "at": 1797233714,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272494,
+          "rate": 0.875,
+          "api_ok": true
         }
       ]
     },
@@ -14683,22 +14683,17 @@
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "first_seen": 1793203725,
       "last_ok": null,
-      "last_fail": 1797233714,
+      "last_fail": 1797272494,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3105,
-        "checked_at": 1797233714
+        "ms": 7643,
+        "checked_at": 1797272494
       },
       "history": [
-        {
-          "at": 1795850141,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -14893,6 +14888,11 @@
           "at": 1797233714,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272494,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -14901,23 +14901,18 @@
       "name": "自动发现·api.11bat.com",
       "api": "http://api.11bat.com/api.php/provide/vod",
       "first_seen": 1793203729,
-      "last_ok": 1797233716,
+      "last_ok": 1797272500,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
-        "rate": 1.0,
+        "sampled": 8,
+        "playable": 7,
+        "rate": 0.875,
         "reason": "",
-        "ms": 6687,
-        "checked_at": 1797233716
+        "ms": 13953,
+        "checked_at": 1797272500
       },
       "history": [
-        {
-          "at": 1795850141,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -15112,6 +15107,11 @@
           "at": 1797233716,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272500,
+          "rate": 0.875,
+          "api_ok": true
         }
       ]
     },
@@ -15120,23 +15120,18 @@
       "name": "自动发现·ikunzyapi.com",
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "first_seen": 1793226481,
-      "last_ok": 1797233716,
+      "last_ok": 1797272500,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 3508,
-        "checked_at": 1797233716
+        "ms": 8479,
+        "checked_at": 1797272500
       },
       "history": [
-        {
-          "at": 1795850141,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -15329,6 +15324,11 @@
         },
         {
           "at": 1797233716,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272500,
           "rate": 1.0,
           "api_ok": true
         }
@@ -15340,22 +15340,17 @@
       "api": "https://api.wujinapi.me/api.php/provide/vod",
       "first_seen": 1793226481,
       "last_ok": 1794321659,
-      "last_fail": 1797233716,
+      "last_fail": 1797272500,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1120,
-        "checked_at": 1797233716
+        "ms": 2602,
+        "checked_at": 1797272500
       },
       "history": [
-        {
-          "at": 1795850141,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -15550,6 +15545,11 @@
           "at": 1797233716,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272500,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -15559,22 +15559,17 @@
       "api": "https://api.1080zyku.com/inc/apijson.php/provide/vod",
       "first_seen": 1793226481,
       "last_ok": 1797112470,
-      "last_fail": 1797233717,
+      "last_fail": 1797272502,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5445,
-        "checked_at": 1797233717
+        "ms": 12385,
+        "checked_at": 1797272502
       },
       "history": [
-        {
-          "at": 1795850143,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -15767,6 +15762,11 @@
         },
         {
           "at": 1797233717,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272502,
           "rate": 0.0,
           "api_ok": true
         }
@@ -15778,22 +15778,17 @@
       "api": "https://hhzyapi.com/api.php/provide/vod",
       "first_seen": 1793226481,
       "last_ok": null,
-      "last_fail": 1797233717,
+      "last_fail": 1797272502,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 336,
-        "checked_at": 1797233717
+        "ms": 1832,
+        "checked_at": 1797272502
       },
       "history": [
-        {
-          "at": 1795850143,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -15986,6 +15981,11 @@
         },
         {
           "at": 1797233717,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272502,
           "rate": 0.0,
           "api_ok": true
         }
@@ -15997,22 +15997,17 @@
       "api": "https://api.wujinapi.net/api.php/provide/vod",
       "first_seen": 1793226481,
       "last_ok": 1794321663,
-      "last_fail": 1797233717,
+      "last_fail": 1797272502,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1056,
-        "checked_at": 1797233717
+        "ms": 2408,
+        "checked_at": 1797272502
       },
       "history": [
-        {
-          "at": 1795850143,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -16207,6 +16202,11 @@
           "at": 1797233717,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272502,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -16216,22 +16216,17 @@
       "api": "https://91md.me/api.php/provide/vod",
       "first_seen": 1793226481,
       "last_ok": 1797112470,
-      "last_fail": 1797233717,
+      "last_fail": 1797272502,
       "overseas": {
         "api_ok": true,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "no play url in feeds",
-        "ms": 110,
-        "checked_at": 1797233717
+        "ms": 310,
+        "checked_at": 1797272502
       },
       "history": [
-        {
-          "at": 1795850143,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -16424,6 +16419,11 @@
         },
         {
           "at": 1797233717,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272502,
           "rate": 0.0,
           "api_ok": true
         }
@@ -16435,22 +16435,17 @@
       "api": "http://cj.lziapi.com/api.php/provide/vod/`",
       "first_seen": 1793226481,
       "last_ok": null,
-      "last_fail": 1797233717,
+      "last_fail": 1797272502,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2487,
-        "checked_at": 1797233717
+        "ms": 6955,
+        "checked_at": 1797272502
       },
       "history": [
-        {
-          "at": 1795850143,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -16645,6 +16640,11 @@
           "at": 1797233717,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272502,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -16654,22 +16654,17 @@
       "api": "http://www.ffzy.tv/api.php/provide/vod/`",
       "first_seen": 1793226481,
       "last_ok": null,
-      "last_fail": 1797233719,
+      "last_fail": 1797272506,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 4794,
-        "checked_at": 1797233719
+        "ms": 11759,
+        "checked_at": 1797272506
       },
       "history": [
-        {
-          "at": 1795850143,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -16862,6 +16857,11 @@
         },
         {
           "at": 1797233719,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272506,
           "rate": 0.0,
           "api_ok": true
         }
@@ -16873,22 +16873,17 @@
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
       "first_seen": 1793226481,
       "last_ok": 1794321666,
-      "last_fail": 1797233719,
+      "last_fail": 1797272506,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1069,
-        "checked_at": 1797233719
+        "ms": 2449,
+        "checked_at": 1797272506
       },
       "history": [
-        {
-          "at": 1795850143,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -17081,6 +17076,11 @@
         },
         {
           "at": 1797233719,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272506,
           "rate": 0.0,
           "api_ok": true
         }
@@ -17092,22 +17092,17 @@
       "api": "https://api.wujinapi.me/api.php/provide/vod/`",
       "first_seen": 1793226481,
       "last_ok": null,
-      "last_fail": 1797233719,
+      "last_fail": 1797272506,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 795,
-        "checked_at": 1797233719
+        "ms": 2397,
+        "checked_at": 1797272506
       },
       "history": [
-        {
-          "at": 1795850143,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -17302,6 +17297,11 @@
           "at": 1797233719,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272506,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -17311,22 +17311,17 @@
       "api": "https://subocj.com/api.php/provide/vod/at/json`",
       "first_seen": 1793226481,
       "last_ok": 1794750387,
-      "last_fail": 1797233719,
+      "last_fail": 1797272506,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1122,
-        "checked_at": 1797233719
+        "ms": 2280,
+        "checked_at": 1797272506
       },
       "history": [
-        {
-          "at": 1795850143,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -17521,6 +17516,11 @@
           "at": 1797233719,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272506,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -17529,23 +17529,18 @@
       "name": "自动发现·m3u8.apiyhzy.com",
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/`",
       "first_seen": 1793226481,
-      "last_ok": 1797233719,
+      "last_ok": 1797272508,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2681,
-        "checked_at": 1797233719
+        "ms": 10463,
+        "checked_at": 1797272508
       },
       "history": [
-        {
-          "at": 1795850144,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -17738,6 +17733,11 @@
         },
         {
           "at": 1797233719,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272508,
           "rate": 1.0,
           "api_ok": true
         }
@@ -17749,22 +17749,17 @@
       "api": "http://sdzyapi.com/api.php/provide/vod/`",
       "first_seen": 1793226481,
       "last_ok": 1794321669,
-      "last_fail": 1797233719,
+      "last_fail": 1797272508,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 481,
-        "checked_at": 1797233719
+        "ms": 2241,
+        "checked_at": 1797272508
       },
       "history": [
-        {
-          "at": 1795850144,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -17959,6 +17954,11 @@
           "at": 1797233719,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272508,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -17968,22 +17968,17 @@
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/`",
       "first_seen": 1793226481,
       "last_ok": null,
-      "last_fail": 1797233719,
+      "last_fail": 1797272508,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3267,
-        "checked_at": 1797233719
+        "ms": 7824,
+        "checked_at": 1797272508
       },
       "history": [
-        {
-          "at": 1795850147,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -18178,6 +18173,11 @@
           "at": 1797233719,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272508,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -18186,23 +18186,18 @@
       "name": "自动发现·api.maoyanapi.top",
       "api": "https://api.maoyanapi.top/api.php/provide/vod/at/xml`",
       "first_seen": 1793226481,
-      "last_ok": 1797233719,
+      "last_ok": 1797272510,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 8,
+        "rate": 1.0,
         "reason": "",
-        "ms": 3014,
-        "checked_at": 1797233719
+        "ms": 9742,
+        "checked_at": 1797272510
       },
       "history": [
-        {
-          "at": 1795850147,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -18397,6 +18392,11 @@
           "at": 1797233719,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272510,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -18406,22 +18406,17 @@
       "api": "https://bfzyapi.com/api.php/provide/vod/at/xml`",
       "first_seen": 1793226483,
       "last_ok": 1795693756,
-      "last_fail": 1797233719,
+      "last_fail": 1797272510,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2142,
-        "checked_at": 1797233719
+        "ms": 6554,
+        "checked_at": 1797272510
       },
       "history": [
-        {
-          "at": 1795850147,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -18614,6 +18609,11 @@
         },
         {
           "at": 1797233719,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272510,
           "rate": 0.0,
           "api_ok": true
         }
@@ -18625,22 +18625,17 @@
       "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/xml`",
       "first_seen": 1793226483,
       "last_ok": 1794321710,
-      "last_fail": 1797233719,
+      "last_fail": 1797272510,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 935,
-        "checked_at": 1797233719
+        "ms": 2674,
+        "checked_at": 1797272510
       },
       "history": [
-        {
-          "at": 1795850147,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -18833,6 +18828,11 @@
         },
         {
           "at": 1797233719,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272510,
           "rate": 0.0,
           "api_ok": true
         }
@@ -18844,22 +18844,17 @@
       "api": "https://www.huyaapi.com/api.php/provide/vod/at/json`",
       "first_seen": 1793226483,
       "last_ok": 1794825127,
-      "last_fail": 1797233719,
+      "last_fail": 1797272510,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 694,
-        "checked_at": 1797233719
+        "ms": 2096,
+        "checked_at": 1797272510
       },
       "history": [
-        {
-          "at": 1795850147,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -19054,6 +19049,11 @@
           "at": 1797233719,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272510,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -19063,22 +19063,17 @@
       "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json`",
       "first_seen": 1793226483,
       "last_ok": null,
-      "last_fail": 1797233722,
+      "last_fail": 1797272513,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3682,
-        "checked_at": 1797233722
+        "ms": 7304,
+        "checked_at": 1797272513
       },
       "history": [
-        {
-          "at": 1795850148,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -19271,6 +19266,11 @@
         },
         {
           "at": 1797233722,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272513,
           "rate": 0.0,
           "api_ok": true
         }
@@ -19282,22 +19282,17 @@
       "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/josn/`",
       "first_seen": 1793226485,
       "last_ok": 1793265346,
-      "last_fail": 1797233722,
+      "last_fail": 1797272513,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 123,
-        "checked_at": 1797233722
+        "ms": 155,
+        "checked_at": 1797272513
       },
       "history": [
-        {
-          "at": 1795850148,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -19492,6 +19487,11 @@
           "at": 1797233722,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272513,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -19500,23 +19500,18 @@
       "name": "自动发现·caiji.maotaizy.cc",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn/`",
       "first_seen": 1793226487,
-      "last_ok": 1797181078,
-      "last_fail": 1797233723,
+      "last_ok": 1797272516,
+      "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 0,
-        "rate": 0.0,
-        "reason": "all sampled streams dead",
-        "ms": 4701,
-        "checked_at": 1797233723
+        "sampled": 8,
+        "playable": 3,
+        "rate": 0.375,
+        "reason": "",
+        "ms": 9257,
+        "checked_at": 1797272516
       },
       "history": [
-        {
-          "at": 1795850148,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 0.0,
@@ -19711,6 +19706,11 @@
           "at": 1797233723,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272516,
+          "rate": 0.375,
+          "api_ok": true
         }
       ]
     },
@@ -19719,23 +19719,18 @@
       "name": "自动发现·ikunzyapi.com",
       "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json`",
       "first_seen": 1793226487,
-      "last_ok": 1797233723,
+      "last_ok": 1797272516,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2125,
-        "checked_at": 1797233723
+        "ms": 6658,
+        "checked_at": 1797272516
       },
       "history": [
-        {
-          "at": 1795850148,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -19930,6 +19925,11 @@
           "at": 1797233723,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272516,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -19938,23 +19938,18 @@
       "name": "自动发现·yhzy.cc",
       "api": "https://yhzy.cc/api.php/provide/vod",
       "first_seen": 1793226487,
-      "last_ok": 1797233723,
+      "last_ok": 1797272519,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2995,
-        "checked_at": 1797233723
+        "ms": 11067,
+        "checked_at": 1797272519
       },
       "history": [
-        {
-          "at": 1795850148,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864679,
           "rate": 1.0,
@@ -20149,6 +20144,11 @@
           "at": 1797233723,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272519,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -20157,23 +20157,18 @@
       "name": "自动发现·dadiapi.com",
       "api": "https://dadiapi.com/api.php/provide/vod",
       "first_seen": 1793226491,
-      "last_ok": 1797233726,
+      "last_ok": 1797272523,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
-        "rate": 1.0,
+        "sampled": 8,
+        "playable": 7,
+        "rate": 0.875,
         "reason": "",
-        "ms": 6904,
-        "checked_at": 1797233726
+        "ms": 14387,
+        "checked_at": 1797272523
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864686,
           "rate": 1.0,
@@ -20368,6 +20363,11 @@
           "at": 1797233726,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272523,
+          "rate": 0.875,
+          "api_ok": true
         }
       ]
     },
@@ -20377,22 +20377,17 @@
       "api": "http://bt4.cc/api.php/provide/vod",
       "first_seen": 1793226491,
       "last_ok": 1797112482,
-      "last_fail": 1797233726,
+      "last_fail": 1797272523,
       "overseas": {
         "api_ok": true,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "no play url in feeds",
-        "ms": 505,
-        "checked_at": 1797233726
+        "ms": 394,
+        "checked_at": 1797272523
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864686,
           "rate": 0.0,
@@ -20585,6 +20580,11 @@
         },
         {
           "at": 1797233726,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272523,
           "rate": 0.0,
           "api_ok": true
         }
@@ -20596,22 +20596,17 @@
       "api": "http://ffzy.tv/api.php/provide/vod",
       "first_seen": 1793226491,
       "last_ok": null,
-      "last_fail": 1797233726,
+      "last_fail": 1797272524,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 4073,
-        "checked_at": 1797233726
+        "ms": 13313,
+        "checked_at": 1797272524
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864686,
           "rate": 0.0,
@@ -20806,6 +20801,11 @@
           "at": 1797233726,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272524,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -20815,22 +20815,17 @@
       "api": "http://cj.ffzyapi.com//api.php/provide/vod",
       "first_seen": 1793226491,
       "last_ok": null,
-      "last_fail": 1797233726,
+      "last_fail": 1797272525,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 4241,
-        "checked_at": 1797233726
+        "ms": 11911,
+        "checked_at": 1797272525
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864686,
           "rate": 0.0,
@@ -21025,6 +21020,11 @@
           "at": 1797233726,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272525,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -21034,22 +21034,17 @@
       "api": "http://www.ffzy.tv/api.php/provide/vod/form/ffm3u8",
       "first_seen": 1793226491,
       "last_ok": null,
-      "last_fail": 1797233726,
+      "last_fail": 1797272527,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 4582,
-        "checked_at": 1797233726
+        "ms": 11882,
+        "checked_at": 1797272527
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864686,
           "rate": 0.0,
@@ -21242,6 +21237,11 @@
         },
         {
           "at": 1797233726,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272527,
           "rate": 0.0,
           "api_ok": true
         }
@@ -21253,22 +21253,17 @@
       "api": "https://cj.10010888.xyz/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233726,
+      "last_fail": 1797272527,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 675,
-        "checked_at": 1797233726
+        "ms": 792,
+        "checked_at": 1797272527
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864686,
           "rate": 0.0,
@@ -21461,6 +21456,11 @@
         },
         {
           "at": 1797233726,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272527,
           "rate": 0.0,
           "api_ok": false
         }
@@ -21472,22 +21472,17 @@
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": 1794321710,
-      "last_fail": 1797233726,
+      "last_fail": 1797272527,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 545,
-        "checked_at": 1797233726
+        "ms": 2105,
+        "checked_at": 1797272527
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864686,
           "rate": 0.0,
@@ -21682,6 +21677,11 @@
           "at": 1797233726,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272527,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -21691,22 +21691,17 @@
       "api": "http://ffzy3.tv/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233727,
+      "last_fail": 1797272530,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3975,
-        "checked_at": 1797233727
+        "ms": 11428,
+        "checked_at": 1797272530
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864689,
           "rate": 0.0,
@@ -21901,6 +21896,11 @@
           "at": 1797233727,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272530,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -21910,22 +21910,17 @@
       "api": "http://ffzy4.tv/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233727,
+      "last_fail": 1797272531,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3788,
-        "checked_at": 1797233727
+        "ms": 11807,
+        "checked_at": 1797272531
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864690,
           "rate": 0.0,
@@ -22120,6 +22115,11 @@
           "at": 1797233727,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272531,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -22129,22 +22129,17 @@
       "api": "http://www.lzzy.tv/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233727,
+      "last_fail": 1797272531,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2285,
-        "checked_at": 1797233727
+        "ms": 6020,
+        "checked_at": 1797272531
       },
       "history": [
-        {
-          "at": 1795850153,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864690,
           "rate": 0.0,
@@ -22339,6 +22334,11 @@
           "at": 1797233727,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272531,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -22348,22 +22348,17 @@
       "api": "http://ffzy5.tv/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233729,
+      "last_fail": 1797272536,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3784,
-        "checked_at": 1797233729
+        "ms": 11803,
+        "checked_at": 1797272536
       },
       "history": [
-        {
-          "at": 1795850156,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864690,
           "rate": 0.0,
@@ -22558,6 +22553,11 @@
           "at": 1797233729,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272536,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -22567,22 +22567,17 @@
       "api": "https://lzizy4.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233729,
+      "last_fail": 1797272536,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2990,
-        "checked_at": 1797233729
+        "ms": 6083,
+        "checked_at": 1797272536
       },
       "history": [
-        {
-          "at": 1795850156,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864690,
           "rate": 0.0,
@@ -22777,6 +22772,11 @@
           "at": 1797233729,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272536,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -22786,22 +22786,17 @@
       "api": "https://lzizy8.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233729,
+      "last_fail": 1797272536,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2217,
-        "checked_at": 1797233729
+        "ms": 5932,
+        "checked_at": 1797272536
       },
       "history": [
-        {
-          "at": 1795850156,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864690,
           "rate": 0.0,
@@ -22996,6 +22991,11 @@
           "at": 1797233729,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272536,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -23005,22 +23005,17 @@
       "api": "https://lzizy2.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233729,
+      "last_fail": 1797272536,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2409,
-        "checked_at": 1797233729
+        "ms": 6240,
+        "checked_at": 1797272536
       },
       "history": [
-        {
-          "at": 1795850156,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864690,
           "rate": 0.0,
@@ -23215,6 +23210,11 @@
           "at": 1797233729,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272536,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -23224,22 +23224,17 @@
       "api": "https://lzizy5.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233729,
+      "last_fail": 1797272537,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2151,
-        "checked_at": 1797233729
+        "ms": 6055,
+        "checked_at": 1797272537
       },
       "history": [
-        {
-          "at": 1795850156,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864694,
           "rate": 0.0,
@@ -23434,6 +23429,11 @@
           "at": 1797233729,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272537,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -23443,22 +23443,17 @@
       "api": "http://lzizy.net/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233729,
+      "last_fail": 1797272537,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2047,
-        "checked_at": 1797233729
+        "ms": 6203,
+        "checked_at": 1797272537
       },
       "history": [
-        {
-          "at": 1795850156,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864695,
           "rate": 0.0,
@@ -23653,6 +23648,11 @@
           "at": 1797233729,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272537,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -23662,22 +23662,17 @@
       "api": "https://lzizy3.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233730,
+      "last_fail": 1797272538,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1912,
-        "checked_at": 1797233730
+        "ms": 6419,
+        "checked_at": 1797272538
       },
       "history": [
-        {
-          "at": 1795850156,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864695,
           "rate": 0.0,
@@ -23872,6 +23867,11 @@
           "at": 1797233730,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272538,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -23880,23 +23880,18 @@
       "name": "自动发现·api.apiyhzy.com",
       "api": "https://api.apiyhzy.com/api.php/provide/vod",
       "first_seen": 1793251099,
-      "last_ok": 1797233732,
+      "last_ok": 1797272544,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2674,
-        "checked_at": 1797233732
+        "ms": 11573,
+        "checked_at": 1797272544
       },
       "history": [
-        {
-          "at": 1795850156,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864698,
           "rate": 1.0,
@@ -24089,6 +24084,11 @@
         },
         {
           "at": 1797233732,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272544,
           "rate": 1.0,
           "api_ok": true
         }
@@ -24100,22 +24100,17 @@
       "api": "https://zuidazy.co/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": 1794321710,
-      "last_fail": 1797233732,
+      "last_fail": 1797272544,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1204,
-        "checked_at": 1797233732
+        "ms": 2784,
+        "checked_at": 1797272544
       },
       "history": [
-        {
-          "at": 1795850156,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864698,
           "rate": 0.0,
@@ -24310,6 +24305,11 @@
           "at": 1797233732,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272544,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -24318,23 +24318,18 @@
       "name": "自动发现·www.mdzyapi.com",
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "first_seen": 1793251099,
-      "last_ok": 1797233732,
+      "last_ok": 1797272547,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 8,
+        "rate": 1.0,
         "reason": "",
-        "ms": 2584,
-        "checked_at": 1797233732
+        "ms": 11124,
+        "checked_at": 1797272547
       },
       "history": [
-        {
-          "at": 1795850157,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864698,
           "rate": 1.0,
@@ -24529,6 +24524,11 @@
           "at": 1797233732,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272547,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -24538,22 +24538,17 @@
       "api": "https://niuniuzy3.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": 1794321710,
-      "last_fail": 1797233732,
+      "last_fail": 1797272547,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 951,
-        "checked_at": 1797233732
+        "ms": 2328,
+        "checked_at": 1797272547
       },
       "history": [
-        {
-          "at": 1795850157,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864698,
           "rate": 0.0,
@@ -24748,6 +24743,11 @@
           "at": 1797233732,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272547,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -24757,22 +24757,17 @@
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233733,
+      "last_fail": 1797272547,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3276,
-        "checked_at": 1797233733
+        "ms": 10043,
+        "checked_at": 1797272547
       },
       "history": [
-        {
-          "at": 1795850159,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864724,
           "rate": 0.0,
@@ -24965,6 +24960,11 @@
         },
         {
           "at": 1797233733,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272547,
           "rate": 0.0,
           "api_ok": true
         }
@@ -24976,22 +24976,17 @@
       "api": "https://91av.cyou/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": 1794115942,
-      "last_fail": 1797233733,
+      "last_fail": 1797272547,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 526,
-        "checked_at": 1797233733
+        "ms": 555,
+        "checked_at": 1797272547
       },
       "history": [
-        {
-          "at": 1795850159,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864724,
           "rate": 0.0,
@@ -25184,6 +25179,11 @@
         },
         {
           "at": 1797233733,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272547,
           "rate": 0.0,
           "api_ok": false
         }
@@ -25195,22 +25195,17 @@
       "api": "https://zuidazy.me/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": 1794321710,
-      "last_fail": 1797233733,
+      "last_fail": 1797272547,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 931,
-        "checked_at": 1797233733
+        "ms": 2160,
+        "checked_at": 1797272547
       },
       "history": [
-        {
-          "at": 1795850159,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864724,
           "rate": 0.0,
@@ -25405,6 +25400,11 @@
           "at": 1797233733,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272547,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -25414,22 +25414,17 @@
       "api": "https://ty.tyyszy5.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233733,
+      "last_fail": 1797272547,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2133,
-        "checked_at": 1797233733
+        "ms": 3515,
+        "checked_at": 1797272547
       },
       "history": [
-        {
-          "at": 1795850159,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864724,
           "rate": 0.0,
@@ -25624,6 +25619,11 @@
           "at": 1797233733,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272547,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -25633,22 +25633,17 @@
       "api": "https://api.zeqaht.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": null,
-      "last_fail": 1797233736,
+      "last_fail": 1797272547,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5079,
-        "checked_at": 1797233736
+        "ms": 3151,
+        "checked_at": 1797272547
       },
       "history": [
-        {
-          "at": 1795850159,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864724,
           "rate": 0.0,
@@ -25843,6 +25838,11 @@
           "at": 1797233736,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272547,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -25852,22 +25852,17 @@
       "api": "https://yayazy2.com/api.php/provide/vod",
       "first_seen": 1793251099,
       "last_ok": 1794321722,
-      "last_fail": 1797233736,
+      "last_fail": 1797272547,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1265,
-        "checked_at": 1797233736
+        "ms": 2695,
+        "checked_at": 1797272547
       },
       "history": [
-        {
-          "at": 1795850159,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864724,
           "rate": 0.0,
@@ -26062,6 +26057,11 @@
           "at": 1797233736,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272547,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -26070,23 +26070,18 @@
       "name": "自动发现·360zy.tv",
       "api": "https://360zy.tv/api.php/provide/vod",
       "first_seen": 1793251104,
-      "last_ok": 1797233757,
+      "last_ok": 1797272576,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 25825,
-        "checked_at": 1797233757
+        "ms": 33906,
+        "checked_at": 1797272576
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864753,
           "rate": 0.875,
@@ -26281,6 +26276,11 @@
           "at": 1797233757,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272576,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -26289,23 +26289,18 @@
       "name": "自动发现·www.moduzy.com",
       "api": "https://www.moduzy.com/api.php/provide/vod",
       "first_seen": 1793277882,
-      "last_ok": 1797233757,
+      "last_ok": 1797272576,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 8,
+        "rate": 1.0,
         "reason": "",
-        "ms": 3096,
-        "checked_at": 1797233757
+        "ms": 10466,
+        "checked_at": 1797272576
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864753,
           "rate": 1.0,
@@ -26500,6 +26495,11 @@
           "at": 1797233757,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272576,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -26508,23 +26508,18 @@
       "name": "自动发现·360zy.com",
       "api": "https://360zy.com/api.php/provide/vod",
       "first_seen": 1793352673,
-      "last_ok": 1797233769,
+      "last_ok": 1797272579,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 36526,
-        "checked_at": 1797233769
+        "ms": 35789,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864769,
           "rate": 0.875,
@@ -26719,6 +26714,11 @@
           "at": 1797233769,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272579,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -26728,22 +26728,17 @@
       "api": "https://vnzyz.com/api.php/provide/vod",
       "first_seen": 1793352673,
       "last_ok": null,
-      "last_fail": 1797233769,
+      "last_fail": 1797272579,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 811,
-        "checked_at": 1797233769
+        "ms": 2337,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864769,
           "rate": 0.0,
@@ -26938,6 +26933,11 @@
           "at": 1797233769,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272579,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -26946,23 +26946,18 @@
       "name": "自动发现·apilsbzy1.com",
       "api": "https://apilsbzy1.com/api.php/provide/vod",
       "first_seen": 1793352673,
-      "last_ok": 1797233769,
+      "last_ok": 1797272579,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 5,
+        "rate": 0.625,
         "reason": "",
-        "ms": 1008,
-        "checked_at": 1797233769
+        "ms": 6317,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864769,
           "rate": 0.75,
@@ -27157,6 +27152,11 @@
           "at": 1797233769,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272579,
+          "rate": 0.625,
+          "api_ok": true
         }
       ]
     },
@@ -27165,23 +27165,18 @@
       "name": "自动发现·360zyzz.com",
       "api": "https://360zyzz.com/api.php/provide/vod",
       "first_seen": 1793352673,
-      "last_ok": 1797233774,
+      "last_ok": 1797272579,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 8,
+        "rate": 1.0,
         "reason": "",
-        "ms": 40444,
-        "checked_at": 1797233774
+        "ms": 27900,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.875,
@@ -27376,6 +27371,11 @@
           "at": 1797233774,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272579,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -27385,22 +27385,17 @@
       "api": "https://jyzyapi.com/api.php/provide/vod",
       "first_seen": 1793352673,
       "last_ok": 1796738228,
-      "last_fail": 1797233774,
+      "last_fail": 1797272579,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2230,
-        "checked_at": 1797233774
+        "ms": 5931,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -27595,6 +27590,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272579,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -27603,23 +27603,18 @@
       "name": "自动发现·caiji.maotaizy.cc",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn",
       "first_seen": 1793352673,
-      "last_ok": 1797181149,
-      "last_fail": 1797233774,
+      "last_ok": 1797272579,
+      "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 0,
-        "rate": 0.0,
-        "reason": "all sampled streams dead",
-        "ms": 3679,
-        "checked_at": 1797233774
+        "sampled": 8,
+        "playable": 3,
+        "rate": 0.375,
+        "reason": "",
+        "ms": 11177,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -27814,6 +27809,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272579,
+          "rate": 0.375,
+          "api_ok": true
         }
       ]
     },
@@ -27822,23 +27822,18 @@
       "name": "自动发现·apidanaizi.com",
       "api": "https://apidanaizi.com/api.php/provide/vod",
       "first_seen": 1793398233,
-      "last_ok": 1797233774,
+      "last_ok": 1797272579,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 1887,
-        "checked_at": 1797233774
+        "ms": 7468,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 1.0,
@@ -28031,6 +28026,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272579,
           "rate": 1.0,
           "api_ok": true
         }
@@ -28042,22 +28042,17 @@
       "api": "http://www.zitv.cc/api.php/provide/vod",
       "first_seen": 1793398233,
       "last_ok": 1793511067,
-      "last_fail": 1797233774,
+      "last_fail": 1797272579,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 403",
-        "ms": 78,
-        "checked_at": 1797233774
+        "ms": 175,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -28252,6 +28247,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272579,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -28261,22 +28261,17 @@
       "api": "http://ffzy1.tv/api.php/provide/vod",
       "first_seen": 1793398233,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272579,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 4946,
-        "checked_at": 1797233774
+        "ms": 13015,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -28471,6 +28466,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272579,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -28480,22 +28480,17 @@
       "api": "https://lzizy1.com/api.php/provide/vod",
       "first_seen": 1793398233,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272579,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2190,
-        "checked_at": 1797233774
+        "ms": 6010,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -28688,6 +28683,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272579,
           "rate": 0.0,
           "api_ok": true
         }
@@ -28699,22 +28699,17 @@
       "api": "https://app.bfzyapi.com/api.php/provide/vod",
       "first_seen": 1793398233,
       "last_ok": 1795693847,
-      "last_fail": 1797233774,
+      "last_fail": 1797272579,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2521,
-        "checked_at": 1797233774
+        "ms": 6784,
+        "checked_at": 1797272579
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -28909,6 +28904,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272579,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -28918,22 +28918,17 @@
       "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
       "first_seen": 1793467138,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272581,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5519,
-        "checked_at": 1797233774
+        "ms": 14492,
+        "checked_at": 1797272581
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -29128,6 +29123,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272581,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -29137,22 +29137,17 @@
       "api": "https://www.ysxq.cc/api.php/provide/vod",
       "first_seen": 1793467138,
       "last_ok": 1796370097,
-      "last_fail": 1797233774,
+      "last_fail": 1797272581,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 404",
-        "ms": 325,
-        "checked_at": 1797233774
+        "ms": 1000,
+        "checked_at": 1797272581
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.125,
@@ -29347,6 +29342,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272581,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -29356,22 +29356,17 @@
       "api": "http://tyyszy.com/api.php/provide/vod",
       "first_seen": 1793467138,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272581,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 685,
-        "checked_at": 1797233774
+        "ms": 1621,
+        "checked_at": 1797272581
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -29566,6 +29561,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272581,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -29575,22 +29575,17 @@
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "first_seen": 1793467138,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272584,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 8309,
-        "checked_at": 1797233774
+        "ms": 15017,
+        "checked_at": 1797272584
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -29785,6 +29780,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272584,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -29794,22 +29794,17 @@
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8",
       "first_seen": 1793467138,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272584,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5365,
-        "checked_at": 1797233774
+        "ms": 13831,
+        "checked_at": 1797272584
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -30002,6 +29997,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272584,
           "rate": 0.0,
           "api_ok": true
         }
@@ -30013,22 +30013,17 @@
       "api": "https://tyyszyapi.com/api.php/provide/vod",
       "first_seen": 1793467138,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272584,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 599,
-        "checked_at": 1797233774
+        "ms": 1778,
+        "checked_at": 1797272584
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -30221,6 +30216,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272584,
           "rate": 0.0,
           "api_ok": true
         }
@@ -30232,22 +30232,17 @@
       "api": "https://xxavs.com/api.php/provide/vod",
       "first_seen": 1793467138,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272584,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 261,
-        "checked_at": 1797233774
+        "ms": 187,
+        "checked_at": 1797272584
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -30442,6 +30437,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272584,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -30451,22 +30451,17 @@
       "api": "https://hsckzy.vip/api.php/provide/vod",
       "first_seen": 1793467138,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272584,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 822,
-        "checked_at": 1797233774
+        "ms": 3458,
+        "checked_at": 1797272584
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -30661,6 +30656,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272584,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -30669,23 +30669,18 @@
       "name": "自动发现·thzy1.me",
       "api": "https://thzy1.me/api.php/provide/vod",
       "first_seen": 1793467138,
-      "last_ok": 1797233774,
+      "last_ok": 1797272585,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 3537,
-        "checked_at": 1797233774
+        "ms": 8533,
+        "checked_at": 1797272585
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 1.0,
@@ -30878,6 +30873,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272585,
           "rate": 1.0,
           "api_ok": true
         }
@@ -30889,22 +30889,17 @@
       "api": "https://dbzy.tv/api.php/provide/vod",
       "first_seen": 1793527546,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272585,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 444,
-        "checked_at": 1797233774
+        "ms": 345,
+        "checked_at": 1797272585
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -31097,6 +31092,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272585,
           "rate": 0.0,
           "api_ok": false
         }
@@ -31108,22 +31108,17 @@
       "api": "https://api.wujinapi.cc/api.php/provide/vod",
       "first_seen": 1793527546,
       "last_ok": 1794321731,
-      "last_fail": 1797233774,
+      "last_fail": 1797272585,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 766,
-        "checked_at": 1797233774
+        "ms": 2115,
+        "checked_at": 1797272585
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -31318,6 +31313,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272585,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -31327,22 +31327,17 @@
       "api": "https://cj.yayazy.net/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": 1794321733,
-      "last_fail": 1797233774,
+      "last_fail": 1797272585,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 963,
-        "checked_at": 1797233774
+        "ms": 2241,
+        "checked_at": 1797272585
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -31537,6 +31532,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272585,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -31546,22 +31546,17 @@
       "api": "https://jinyingzy.com/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": 1796647087,
-      "last_fail": 1797233774,
+      "last_fail": 1797272587,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 11027,
-        "checked_at": 1797233774
+        "ms": 6526,
+        "checked_at": 1797272587
       },
       "history": [
-        {
-          "at": 1795850181,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -31756,6 +31751,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272587,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -31765,22 +31765,17 @@
       "api": "https://api.souavzy.vip/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": 1794321734,
-      "last_fail": 1797233774,
+      "last_fail": 1797272587,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2090,
-        "checked_at": 1797233774
+        "ms": 4519,
+        "checked_at": 1797272587
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -31975,6 +31970,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272587,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -31983,23 +31983,18 @@
       "name": "自动发现·xingba111.com",
       "api": "https://xingba111.com/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272596,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 4,
+        "rate": 0.5,
         "reason": "",
-        "ms": 6938,
-        "checked_at": 1797233774
+        "ms": 14670,
+        "checked_at": 1797272596
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.625,
@@ -32194,6 +32189,11 @@
           "at": 1797233774,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272596,
+          "rate": 0.5,
+          "api_ok": true
         }
       ]
     },
@@ -32203,22 +32203,17 @@
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272596,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1584,
-        "checked_at": 1797233774
+        "ms": 5530,
+        "checked_at": 1797272596
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.0,
@@ -32413,6 +32408,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272596,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -32421,23 +32421,18 @@
       "name": "自动发现·jipinvip1.com",
       "api": "https://jipinvip1.com/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272601,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 7,
+        "rate": 0.875,
         "reason": "",
-        "ms": 2785,
-        "checked_at": 1797233774
+        "ms": 17163,
+        "checked_at": 1797272601
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 0.625,
@@ -32632,6 +32627,11 @@
           "at": 1797233774,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272601,
+          "rate": 0.875,
+          "api_ok": true
         }
       ]
     },
@@ -32640,23 +32640,18 @@
       "name": "自动发现·api.huosuapi.cc",
       "api": "https://api.huosuapi.cc/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272601,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2921,
-        "checked_at": 1797233774
+        "ms": 9477,
+        "checked_at": 1797272601
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 1.0,
@@ -32851,6 +32846,11 @@
           "at": 1797233774,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272601,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -32859,23 +32859,18 @@
       "name": "自动发现·api.heiapi.cc",
       "api": "https://api.heiapi.cc/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272601,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2948,
-        "checked_at": 1797233774
+        "ms": 8054,
+        "checked_at": 1797272601
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 1.0,
@@ -33070,6 +33065,11 @@
           "at": 1797233774,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272601,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -33078,23 +33078,18 @@
       "name": "自动发现·seep.eu.org",
       "api": "https://seep.eu.org/https://ikunzyapi.com/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272601,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 1925,
-        "checked_at": 1797233774
+        "ms": 8923,
+        "checked_at": 1797272601
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864781,
           "rate": 1.0,
@@ -33287,6 +33282,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272601,
           "rate": 1.0,
           "api_ok": true
         }
@@ -33298,22 +33298,17 @@
       "api": "http://150.109.94.44:1112/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": 1797112507,
-      "last_fail": 1797233774,
+      "last_fail": 1797272603,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5242,
-        "checked_at": 1797233774
+        "ms": 13717,
+        "checked_at": 1797272603
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864782,
           "rate": 0.0,
@@ -33506,6 +33501,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272603,
           "rate": 0.0,
           "api_ok": true
         }
@@ -33516,23 +33516,18 @@
       "name": "自动发现·bhziyuan.com",
       "api": "https://bhziyuan.com/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272603,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2318,
-        "checked_at": 1797233774
+        "ms": 6507,
+        "checked_at": 1797272603
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.333,
-          "api_ok": true
-        },
         {
           "at": 1795864782,
           "rate": 1.0,
@@ -33725,6 +33720,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272603,
           "rate": 1.0,
           "api_ok": true
         }
@@ -33736,22 +33736,17 @@
       "api": "https://seep.eu.org/https://91md.me/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": 1797112507,
-      "last_fail": 1797233774,
+      "last_fail": 1797272603,
       "overseas": {
         "api_ok": true,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "no play url in feeds",
-        "ms": 451,
-        "checked_at": 1797233774
+        "ms": 419,
+        "checked_at": 1797272603
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864782,
           "rate": 0.0,
@@ -33944,6 +33939,11 @@
         },
         {
           "at": 1797233774,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272603,
           "rate": 0.0,
           "api_ok": true
         }
@@ -33955,22 +33955,17 @@
       "api": "https://javbus.sbs/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272603,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 187,
-        "checked_at": 1797233774
+        "ms": 467,
+        "checked_at": 1797272603
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864782,
           "rate": 0.0,
@@ -34165,6 +34160,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272603,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -34174,22 +34174,17 @@
       "api": "https://19q.cc/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": 1797097318,
-      "last_fail": 1797233774,
+      "last_fail": 1797272603,
       "overseas": {
         "api_ok": true,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "no play url in feeds",
-        "ms": 251,
-        "checked_at": 1797233774
+        "ms": 817,
+        "checked_at": 1797272603
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864782,
           "rate": 0.0,
@@ -34384,6 +34379,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272603,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -34392,23 +34392,18 @@
       "name": "自动发现·seep.eu.org",
       "api": "https://seep.eu.org/https://fqzy.me/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272605,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 3050,
-        "checked_at": 1797233774
+        "ms": 8247,
+        "checked_at": 1797272605
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 1.0,
@@ -34603,6 +34598,11 @@
           "at": 1797233774,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272605,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -34611,23 +34611,18 @@
       "name": "自动发现·aosikazy8.com",
       "api": "https://aosikazy8.com/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272605,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 3397,
-        "checked_at": 1797233774
+        "ms": 8637,
+        "checked_at": 1797272605
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 1.0,
@@ -34822,6 +34817,11 @@
           "at": 1797233774,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272605,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -34830,23 +34830,18 @@
       "name": "自动发现·api.douapi.cc",
       "api": "https://api.douapi.cc/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272605,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
-        "rate": 1.0,
+        "sampled": 8,
+        "playable": 6,
+        "rate": 0.75,
         "reason": "",
-        "ms": 1821,
-        "checked_at": 1797233774
+        "ms": 5845,
+        "checked_at": 1797272605
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 1.0,
@@ -35041,6 +35036,11 @@
           "at": 1797233774,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272605,
+          "rate": 0.75,
+          "api_ok": true
         }
       ]
     },
@@ -35050,22 +35050,17 @@
       "api": "https://seep.eu.org/https://xxavs.com/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272605,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 716,
-        "checked_at": 1797233774
+        "ms": 763,
+        "checked_at": 1797272605
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864833,
           "rate": 0.0,
@@ -35260,6 +35255,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272605,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -35269,22 +35269,17 @@
       "api": "https://seep.eu.org/https://www.bt4.cc/api.php/provide/vod",
       "first_seen": 1793527567,
       "last_ok": 1797112507,
-      "last_fail": 1797233774,
+      "last_fail": 1797272605,
       "overseas": {
         "api_ok": true,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "no play url in feeds",
-        "ms": 485,
-        "checked_at": 1797233774
+        "ms": 724,
+        "checked_at": 1797272605
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 0.0,
@@ -35479,6 +35474,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272605,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -35487,23 +35487,18 @@
       "name": "自动发现·api.xgbbk8.com",
       "api": "https://api.xgbbk8.com/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272615,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 4,
+        "rate": 0.5,
         "reason": "",
-        "ms": 6764,
-        "checked_at": 1797233774
+        "ms": 13844,
+        "checked_at": 1797272615
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 0.625,
@@ -35698,6 +35693,11 @@
           "at": 1797233774,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272615,
+          "rate": 0.5,
+          "api_ok": true
         }
       ]
     },
@@ -35706,23 +35706,18 @@
       "name": "自动发现·chujia.cc",
       "api": "http://chujia.cc/api.php/provide/vod",
       "first_seen": 1793527567,
-      "last_ok": 1797233774,
+      "last_ok": 1797272615,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 6,
+        "playable": 6,
         "rate": 1.0,
         "reason": "",
-        "ms": 1341,
-        "checked_at": 1797233774
+        "ms": 3233,
+        "checked_at": 1797272615
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 0.0,
@@ -35917,6 +35912,11 @@
           "at": 1797233774,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272615,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -35926,22 +35926,17 @@
       "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod",
       "first_seen": 1793527571,
       "last_ok": null,
-      "last_fail": 1797233774,
+      "last_fail": 1797272615,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3940,
-        "checked_at": 1797233774
+        "ms": 12132,
+        "checked_at": 1797272615
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 0.0,
@@ -36136,6 +36131,11 @@
           "at": 1797233774,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272615,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -36144,23 +36144,18 @@
       "name": "自动发现·api.wsyzy.net",
       "api": "https://api.wsyzy.net/api.php/provide/vod",
       "first_seen": 1793527571,
-      "last_ok": 1797233774,
+      "last_ok": 1797272617,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2378,
-        "checked_at": 1797233774
+        "ms": 13427,
+        "checked_at": 1797272617
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 1.0,
@@ -36355,6 +36350,11 @@
           "at": 1797233774,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272617,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -36363,23 +36363,18 @@
       "name": "自动发现·shayuzy1.com",
       "api": "https://shayuzy1.com/api.php/provide/vod",
       "first_seen": 1793615858,
-      "last_ok": 1797233776,
+      "last_ok": 1797272627,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 10379,
-        "checked_at": 1797233776
+        "ms": 22538,
+        "checked_at": 1797272627
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 1.0,
@@ -36574,6 +36569,11 @@
           "at": 1797233776,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272627,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -36583,22 +36583,17 @@
       "api": "https://api.okzyw.net/api.php/provide/vod",
       "first_seen": 1793615858,
       "last_ok": null,
-      "last_fail": 1797233776,
+      "last_fail": 1797272627,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 793,
-        "checked_at": 1797233776
+        "ms": 2164,
+        "checked_at": 1797272627
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 0.0,
@@ -36793,6 +36788,11 @@
           "at": 1797233776,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272627,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -36801,23 +36801,18 @@
       "name": "自动发现·www.ikunzy.com",
       "api": "https://www.ikunzy.com/api.php/provide/vod",
       "first_seen": 1793615858,
-      "last_ok": 1797233776,
+      "last_ok": 1797272627,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2030,
-        "checked_at": 1797233776
+        "ms": 7135,
+        "checked_at": 1797272627
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864833,
           "rate": 1.0,
@@ -37012,6 +37007,11 @@
           "at": 1797233776,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272627,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -37021,22 +37021,17 @@
       "api": "https://api.juliang.live/api/provide/vod",
       "first_seen": 1793615858,
       "last_ok": 1797166323,
-      "last_fail": 1797233776,
+      "last_fail": 1797272627,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 4232,
-        "checked_at": 1797233776
+        "ms": 8469,
+        "checked_at": 1797272627
       },
       "history": [
-        {
-          "at": 1795850193,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 1.0,
@@ -37231,6 +37226,11 @@
           "at": 1797233776,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272627,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -37240,22 +37240,17 @@
       "api": "http://www.cmov.cn/api.php/provide/vod",
       "first_seen": 1793615858,
       "last_ok": 1795779873,
-      "last_fail": 1797233776,
+      "last_fail": 1797272634,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
-        "reason": "api http 502",
-        "ms": 1949,
-        "checked_at": 1797233776
+        "reason": "api http 0",
+        "ms": 21706,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -37448,6 +37443,11 @@
         },
         {
           "at": 1797233776,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272634,
           "rate": 0.0,
           "api_ok": false
         }
@@ -37459,22 +37459,17 @@
       "api": "https://niuniuzy6.com/api.php/provide/vod",
       "first_seen": 1793615858,
       "last_ok": 1794321763,
-      "last_fail": 1797233776,
+      "last_fail": 1797272634,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 866,
-        "checked_at": 1797233776
+        "ms": 2248,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -37669,6 +37664,11 @@
           "at": 1797233776,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272634,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -37677,23 +37677,18 @@
       "name": "自动发现·www.tianmei.pw",
       "api": "http://www.tianmei.pw/api.php/provide/vod",
       "first_seen": 1793701830,
-      "last_ok": 1797233776,
+      "last_ok": 1797272634,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 6,
+        "playable": 6,
         "rate": 1.0,
         "reason": "",
-        "ms": 1405,
-        "checked_at": 1797233776
+        "ms": 3785,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -37888,6 +37883,11 @@
           "at": 1797233776,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272634,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -37897,22 +37897,17 @@
       "api": "https://api.apibdzy.com//api.php/provide/vod",
       "first_seen": 1793701830,
       "last_ok": 1795693904,
-      "last_fail": 1797233776,
+      "last_fail": 1797272634,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 3370,
-        "checked_at": 1797233776
+        "ms": 9733,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -38105,6 +38100,11 @@
         },
         {
           "at": 1797233776,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272634,
           "rate": 0.0,
           "api_ok": true
         }
@@ -38116,22 +38116,17 @@
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/josn",
       "first_seen": 1793701830,
       "last_ok": null,
-      "last_fail": 1797233776,
+      "last_fail": 1797272634,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 484,
-        "checked_at": 1797233776
+        "ms": 1916,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -38326,6 +38321,11 @@
           "at": 1797233776,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272634,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -38334,23 +38334,18 @@
       "name": "自动发现·maoyanzy.com",
       "api": "https://maoyanzy.com/api.php/provide/vod",
       "first_seen": 1793701830,
-      "last_ok": 1797233776,
+      "last_ok": 1797272634,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 8,
+        "rate": 1.0,
         "reason": "",
-        "ms": 1682,
-        "checked_at": 1797233776
+        "ms": 7782,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.125,
@@ -38545,6 +38540,11 @@
           "at": 1797233776,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272634,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -38554,22 +38554,17 @@
       "api": "https://tyyszyapi.com/api.php/provide/vod/at",
       "first_seen": 1793701830,
       "last_ok": null,
-      "last_fail": 1797233776,
+      "last_fail": 1797272634,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 407,
-        "checked_at": 1797233776
+        "ms": 1789,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -38762,6 +38757,11 @@
         },
         {
           "at": 1797233776,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272634,
           "rate": 0.0,
           "api_ok": true
         }
@@ -38773,22 +38773,17 @@
       "api": "https://mtzy.me/api.php/provide/vod",
       "first_seen": 1793701854,
       "last_ok": 1794005871,
-      "last_fail": 1797233776,
+      "last_fail": 1797272634,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api http 0",
-        "ms": 516,
-        "checked_at": 1797233776
+        "ms": 424,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -38983,6 +38978,11 @@
           "at": 1797233776,
           "rate": 0.0,
           "api_ok": false
+        },
+        {
+          "at": 1797272634,
+          "rate": 0.0,
+          "api_ok": false
         }
       ]
     },
@@ -38991,23 +38991,18 @@
       "name": "自动发现·caiji.maotaizy.cc",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/josn",
       "first_seen": 1793701874,
-      "last_ok": 1797181196,
-      "last_fail": 1797233777,
+      "last_ok": 1797272634,
+      "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 0,
-        "rate": 0.0,
-        "reason": "all sampled streams dead",
-        "ms": 4273,
-        "checked_at": 1797233777
+        "sampled": 8,
+        "playable": 3,
+        "rate": 0.375,
+        "reason": "",
+        "ms": 10012,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -39202,6 +39197,11 @@
           "at": 1797233777,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272634,
+          "rate": 0.375,
+          "api_ok": true
         }
       ]
     },
@@ -39211,22 +39211,17 @@
       "api": "https://zuida.xyz/api.php/provide/vod",
       "first_seen": 1793701874,
       "last_ok": 1794321763,
-      "last_fail": 1797233777,
+      "last_fail": 1797272634,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 628,
-        "checked_at": 1797233777
+        "ms": 2078,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -39419,6 +39414,11 @@
         },
         {
           "at": 1797233777,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272634,
           "rate": 0.0,
           "api_ok": true
         }
@@ -39430,22 +39430,17 @@
       "api": "https://shandianzy.com/api.php/provide/vod",
       "first_seen": 1793701874,
       "last_ok": 1794321763,
-      "last_fail": 1797233777,
+      "last_fail": 1797272634,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 641,
-        "checked_at": 1797233777
+        "ms": 2067,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.0,
@@ -39640,6 +39635,11 @@
           "at": 1797233777,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272634,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -39648,23 +39648,18 @@
       "name": "自动发现·ckbh1.xyz",
       "api": "https://ckbh1.xyz/api.php/provide/vod",
       "first_seen": 1793701874,
-      "last_ok": 1797233777,
+      "last_ok": 1797272634,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2782,
-        "checked_at": 1797233777
+        "ms": 6879,
+        "checked_at": 1797272634
       },
       "history": [
-        {
-          "at": 1795850195,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 1.0,
@@ -39859,6 +39854,11 @@
           "at": 1797233777,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272634,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -39867,23 +39867,18 @@
       "name": "自动发现·xingba222.com",
       "api": "https://xingba222.com/api.php/provide/vod",
       "first_seen": 1793701874,
-      "last_ok": 1797233780,
+      "last_ok": 1797272638,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 2,
-        "rate": 0.667,
+        "sampled": 8,
+        "playable": 4,
+        "rate": 0.5,
         "reason": "",
-        "ms": 6495,
-        "checked_at": 1797233780
+        "ms": 13016,
+        "checked_at": 1797272638
       },
       "history": [
-        {
-          "at": 1795850199,
-          "rate": 0.667,
-          "api_ok": true
-        },
         {
           "at": 1795864835,
           "rate": 0.625,
@@ -40078,6 +40073,11 @@
           "at": 1797233780,
           "rate": 0.667,
           "api_ok": true
+        },
+        {
+          "at": 1797272638,
+          "rate": 0.5,
+          "api_ok": true
         }
       ]
     },
@@ -40087,22 +40087,17 @@
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/josn",
       "first_seen": 1793701874,
       "last_ok": null,
-      "last_fail": 1797233796,
+      "last_fail": 1797272638,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 22226,
-        "checked_at": 1797233796
+        "ms": 7133,
+        "checked_at": 1797272638
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864846,
           "rate": 0.0,
@@ -40297,6 +40292,11 @@
           "at": 1797233796,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272638,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -40305,23 +40305,18 @@
       "name": "自动发现·shayuzy.com",
       "api": "https://shayuzy.com/api.php/provide/vod",
       "first_seen": 1793701874,
-      "last_ok": 1797233796,
+      "last_ok": 1797272649,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 10914,
-        "checked_at": 1797233796
+        "ms": 21482,
+        "checked_at": 1797272649
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864846,
           "rate": 1.0,
@@ -40516,6 +40511,11 @@
           "at": 1797233796,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272649,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -40524,23 +40524,18 @@
       "name": "自动发现·www.ckzy1.com",
       "api": "https://www.ckzy1.com/api.php/provide/vod",
       "first_seen": 1793701874,
-      "last_ok": 1797233796,
+      "last_ok": 1797272649,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 1523,
-        "checked_at": 1797233796
+        "ms": 8015,
+        "checked_at": 1797272649
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864846,
           "rate": 1.0,
@@ -40735,6 +40730,11 @@
           "at": 1797233796,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272649,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -40744,22 +40744,17 @@
       "api": "https://doudouzy.com/api.php/provide/vod",
       "first_seen": 1793787833,
       "last_ok": 1797233796,
-      "last_fail": null,
+      "last_fail": 1797272649,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
-        "rate": 1.0,
-        "reason": "",
-        "ms": 1609,
-        "checked_at": 1797233796
+        "sampled": 8,
+        "playable": 0,
+        "rate": 0.0,
+        "reason": "all sampled streams dead",
+        "ms": 710,
+        "checked_at": 1797272649
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864846,
           "rate": 0.0,
@@ -40954,6 +40949,11 @@
           "at": 1797233796,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272649,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -40962,23 +40962,18 @@
       "name": "自动发现·beiyong.slapibf.com",
       "api": "https://beiyong.slapibf.com/api.php/provide/vod",
       "first_seen": 1793835151,
-      "last_ok": 1797233796,
+      "last_ok": 1797272649,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 6193,
-        "checked_at": 1797233796
+        "ms": 14609,
+        "checked_at": 1797272649
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864846,
           "rate": 1.0,
@@ -41173,6 +41168,11 @@
           "at": 1797233796,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272649,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -41182,22 +41182,17 @@
       "api": "https://hsckzy.xyz/api.php/provide/vod",
       "first_seen": 1793835151,
       "last_ok": null,
-      "last_fail": 1797233796,
+      "last_fail": 1797272649,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 633,
-        "checked_at": 1797233796
+        "ms": 2816,
+        "checked_at": 1797272649
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864846,
           "rate": 0.0,
@@ -41390,6 +41385,11 @@
         },
         {
           "at": 1797233796,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272649,
           "rate": 0.0,
           "api_ok": true
         }
@@ -41401,22 +41401,17 @@
       "api": "http://pg.cttv.vip/api.php/provide/vod",
       "first_seen": 1793835151,
       "last_ok": 1794174940,
-      "last_fail": 1797233796,
+      "last_fail": 1797272649,
       "overseas": {
         "api_ok": false,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "api not json",
-        "ms": 1320,
-        "checked_at": 1797233796
+        "ms": 665,
+        "checked_at": 1797272649
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.0,
-          "api_ok": false
-        },
         {
           "at": 1795864846,
           "rate": 0.0,
@@ -41609,6 +41604,11 @@
         },
         {
           "at": 1797233796,
+          "rate": 0.0,
+          "api_ok": false
+        },
+        {
+          "at": 1797272649,
           "rate": 0.0,
           "api_ok": false
         }
@@ -41620,22 +41620,17 @@
       "api": "http://101.201.171.207:802/api.php/provide/vod",
       "first_seen": 1793835151,
       "last_ok": null,
-      "last_fail": 1797233796,
+      "last_fail": 1797272649,
       "overseas": {
         "api_ok": true,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "no play url in feeds",
-        "ms": 1309,
-        "checked_at": 1797233796
+        "ms": 1461,
+        "checked_at": 1797272649
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864846,
           "rate": 0.0,
@@ -41828,6 +41823,11 @@
         },
         {
           "at": 1797233796,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272649,
           "rate": 0.0,
           "api_ok": true
         }
@@ -41839,22 +41839,17 @@
       "api": "https://cms.123jx.vip/api.php/provide/vod",
       "first_seen": 1793835151,
       "last_ok": null,
-      "last_fail": 1797233796,
+      "last_fail": 1797272649,
       "overseas": {
         "api_ok": true,
         "sampled": 0,
         "playable": 0,
         "rate": 0.0,
         "reason": "no play url in feeds",
-        "ms": 2444,
-        "checked_at": 1797233796
+        "ms": 2076,
+        "checked_at": 1797272649
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864846,
           "rate": 0.0,
@@ -42049,6 +42044,11 @@
           "at": 1797233796,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272649,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -42057,23 +42057,18 @@
       "name": "自动发现·ikunzy.vip",
       "api": "https://ikunzy.vip/api.php/provide/vod",
       "first_seen": 1793945050,
-      "last_ok": 1797233796,
+      "last_ok": 1797272649,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 2096,
-        "checked_at": 1797233796
+        "ms": 6917,
+        "checked_at": 1797272649
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864846,
           "rate": 1.0,
@@ -42268,6 +42263,11 @@
           "at": 1797233796,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272649,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -42277,22 +42277,17 @@
       "api": "http://dyttzyw.com/api.php/provide/vod",
       "first_seen": 1795813192,
       "last_ok": null,
-      "last_fail": 1797233796,
+      "last_fail": 1797272652,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 6834,
-        "checked_at": 1797233796
+        "ms": 14653,
+        "checked_at": 1797272652
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864848,
           "rate": 0.0,
@@ -42487,6 +42482,11 @@
           "at": 1797233796,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272652,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -42495,23 +42495,18 @@
       "name": "自动发现·www.hongniuzy2.com",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/josn",
       "first_seen": 1795813194,
-      "last_ok": 1797233798,
+      "last_ok": 1797272657,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 16966,
-        "checked_at": 1797233798
+        "ms": 19938,
+        "checked_at": 1797272657
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 1.0,
-          "api_ok": true
-        },
         {
           "at": 1795864901,
           "rate": 0.875,
@@ -42706,6 +42701,11 @@
           "at": 1797233798,
           "rate": 1.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272657,
+          "rate": 1.0,
+          "api_ok": true
         }
       ]
     },
@@ -42714,23 +42714,18 @@
       "name": "自动发现·ddmf.net",
       "api": "https://ddmf.net/api.php/provide/vod",
       "first_seen": 1795813194,
-      "last_ok": 1797181220,
-      "last_fail": 1797233798,
+      "last_ok": 1797272657,
+      "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 0,
-        "rate": 0.0,
-        "reason": "all sampled streams dead",
-        "ms": 3786,
-        "checked_at": 1797233798
+        "sampled": 8,
+        "playable": 1,
+        "rate": 0.125,
+        "reason": "",
+        "ms": 10720,
+        "checked_at": 1797272657
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864901,
           "rate": 0.0,
@@ -42924,6 +42919,11 @@
         {
           "at": 1797233798,
           "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272657,
+          "rate": 0.125,
           "api_ok": true
         }
       ]
@@ -42934,22 +42934,17 @@
       "api": "https://www.hlzyapi.vip/api.php/provide/vod",
       "first_seen": 1795813194,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272657,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 450,
-        "checked_at": 1797233798
+        "ms": 1299,
+        "checked_at": 1797272657
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.0,
-          "api_ok": true
-        },
         {
           "at": 1795864901,
           "rate": 0.0,
@@ -43142,6 +43137,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272657,
           "rate": 0.0,
           "api_ok": true
         }
@@ -43153,22 +43153,17 @@
       "api": "https://yuanlib.com/api.php/provide/vod",
       "first_seen": 1795813194,
       "last_ok": 1797233798,
-      "last_fail": null,
+      "last_fail": 1797272657,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 1,
-        "rate": 0.333,
-        "reason": "",
-        "ms": 2421,
-        "checked_at": 1797233798
+        "sampled": 8,
+        "playable": 0,
+        "rate": 0.0,
+        "reason": "all sampled streams dead",
+        "ms": 923,
+        "checked_at": 1797272657
       },
       "history": [
-        {
-          "at": 1795850235,
-          "rate": 0.333,
-          "api_ok": true
-        },
         {
           "at": 1795864901,
           "rate": 0.125,
@@ -43363,6 +43358,11 @@
           "at": 1797233798,
           "rate": 0.333,
           "api_ok": true
+        },
+        {
+          "at": 1797272657,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -43372,15 +43372,15 @@
       "api": "https://cj.ffzyapi.com/api.php/provide/vod/`",
       "first_seen": 1796043409,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272657,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 4444,
-        "checked_at": 1797233798
+        "ms": 11797,
+        "checked_at": 1797272657
       },
       "history": [
         {
@@ -43545,6 +43545,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272657,
           "rate": 0.0,
           "api_ok": true
         }
@@ -43556,15 +43561,15 @@
       "api": "https://api.guangsuapi.com/api.php/provide/vod/`",
       "first_seen": 1796043409,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272657,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 358,
-        "checked_at": 1797233798
+        "ms": 1518,
+        "checked_at": 1797272657
       },
       "history": [
         {
@@ -43729,6 +43734,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272657,
           "rate": 0.0,
           "api_ok": true
         }
@@ -43740,15 +43750,15 @@
       "api": "https://bfzyapi.com/api.php/provide/vod/`",
       "first_seen": 1796043409,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272657,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 1936,
-        "checked_at": 1797233798
+        "ms": 6218,
+        "checked_at": 1797272657
       },
       "history": [
         {
@@ -43913,6 +43923,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272657,
           "rate": 0.0,
           "api_ok": true
         }
@@ -43924,15 +43939,15 @@
       "api": "https://jszyapi.com/api.php/provide/vod/`",
       "first_seen": 1796043409,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272657,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 761,
-        "checked_at": 1797233798
+        "ms": 2191,
+        "checked_at": 1797272657
       },
       "history": [
         {
@@ -44099,6 +44114,11 @@
           "at": 1797233798,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272657,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -44108,15 +44128,15 @@
       "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/`",
       "first_seen": 1796043409,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272661,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 5180,
-        "checked_at": 1797233798
+        "ms": 12910,
+        "checked_at": 1797272661
       },
       "history": [
         {
@@ -44281,6 +44301,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272661,
           "rate": 0.0,
           "api_ok": true
         }
@@ -44292,15 +44317,15 @@
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/`",
       "first_seen": 1796043409,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272661,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 787,
-        "checked_at": 1797233798
+        "ms": 1446,
+        "checked_at": 1797272661
       },
       "history": [
         {
@@ -44465,6 +44490,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272661,
           "rate": 0.0,
           "api_ok": true
         }
@@ -44476,15 +44506,15 @@
       "api": "https://suoniapi.com/api.php/provide/vod/`",
       "first_seen": 1796043409,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272661,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 895,
-        "checked_at": 1797233798
+        "ms": 2546,
+        "checked_at": 1797272661
       },
       "history": [
         {
@@ -44649,6 +44679,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272661,
           "rate": 0.0,
           "api_ok": true
         }
@@ -44659,16 +44694,16 @@
       "name": "自动发现·ckzy.me",
       "api": "https://ckzy.me/api.php/provide/vod/`",
       "first_seen": 1796043409,
-      "last_ok": 1797233798,
+      "last_ok": 1797272661,
       "last_fail": null,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
-        "playable": 3,
+        "sampled": 8,
+        "playable": 8,
         "rate": 1.0,
         "reason": "",
-        "ms": 988,
-        "checked_at": 1797233798
+        "ms": 7077,
+        "checked_at": 1797272661
       },
       "history": [
         {
@@ -44833,6 +44868,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 1.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272661,
           "rate": 1.0,
           "api_ok": true
         }
@@ -44844,15 +44884,15 @@
       "api": "https://apibfzy.com/api.php/provide/vod",
       "first_seen": 1796588169,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272661,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2027,
-        "checked_at": 1797233798
+        "ms": 6531,
+        "checked_at": 1797272661
       },
       "history": [
         {
@@ -44947,6 +44987,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272661,
           "rate": 0.0,
           "api_ok": true
         }
@@ -44958,15 +45003,15 @@
       "api": "https://lzzyapi.com/api.php/provide/vod",
       "first_seen": 1796588169,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272661,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2138,
-        "checked_at": 1797233798
+        "ms": 6351,
+        "checked_at": 1797272661
       },
       "history": [
         {
@@ -45063,6 +45108,11 @@
           "at": 1797233798,
           "rate": 0.0,
           "api_ok": true
+        },
+        {
+          "at": 1797272661,
+          "rate": 0.0,
+          "api_ok": true
         }
       ]
     },
@@ -45072,15 +45122,15 @@
       "api": "https://lzizy.net/api.php/provide/vod/`",
       "first_seen": 1796588169,
       "last_ok": null,
-      "last_fail": 1797233798,
+      "last_fail": 1797272663,
       "overseas": {
         "api_ok": true,
-        "sampled": 3,
+        "sampled": 8,
         "playable": 0,
         "rate": 0.0,
         "reason": "all sampled streams dead",
-        "ms": 2073,
-        "checked_at": 1797233798
+        "ms": 5813,
+        "checked_at": 1797272663
       },
       "history": [
         {
@@ -45175,6 +45225,11 @@
         },
         {
           "at": 1797233798,
+          "rate": 0.0,
+          "api_ok": true
+        },
+        {
+          "at": 1797272663,
           "rate": 0.0,
           "api_ok": true
         }
